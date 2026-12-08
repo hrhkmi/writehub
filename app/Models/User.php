@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Student Name : Hairi Hakimi
  * Student ID   : SWE24070880
@@ -7,7 +8,6 @@
 namespace App\Models;
 
 use Database\Factories\UserFactory;
-use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Hidden;
 use Illuminate\Database\Eloquent\Factories\HasFactory;

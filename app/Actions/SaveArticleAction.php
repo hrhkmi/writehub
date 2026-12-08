@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Student Name : Hairi Hakimi
  * Student ID   : SWE24070880
@@ -15,7 +16,7 @@ class SaveArticleAction
     /**
      * Create a new article (when $article is null) or update an existing one.
      *
-     * @param array<string, mixed> $data validated data from SaveArticleRequest
+     * @param  array<string, mixed>  $data  validated data from SaveArticleRequest
      */
     public function handle(User $user, array $data, ?Article $article = null): Article
     {
@@ -29,6 +30,7 @@ class SaveArticleAction
 
         if ($article) {
             $article->update($data);
+
             return $article;
         }
 

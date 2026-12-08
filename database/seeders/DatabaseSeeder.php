@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Student Name : Hairi Hakimi
  * Student ID   : SWE24070880
@@ -17,7 +18,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $alice = $this->makeUser('Alice Admin', 'admin@example.com', true);
-        $bob   = $this->makeUser('Bob Writer', 'bob@example.com');
+        $bob = $this->makeUser('Bob Writer', 'bob@example.com');
         $carol = $this->makeUser('Carol Writer', 'carol@example.com');
 
         $bob->articles()->create([

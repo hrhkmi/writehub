@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Student Name : Hairi Hakimi
  * Student ID   : SWE24070880
@@ -20,6 +21,7 @@ class SaveArticleRequest extends FormRequest
         }
 
         $articleId = $this->articleId();
+
         return $articleId
             ? $user->can('update', Article::findOrFail($articleId))
             : $user->can('create', Article::class);
